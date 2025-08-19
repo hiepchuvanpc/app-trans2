@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">TransApp - Dịch Màn Hình</string>
+    
+    <!-- Main Activity -->
+    <string name="language_selection">Chọn ngôn ngữ</string>
+    <string name="source_language">Ngôn ngữ đầu vào</string>
+    <string name="target_language">Ngôn ngữ đầu ra</string>
+    <string name="swap_languages">Đổi ngôn ngữ</string>
+    <string name="offline_translation">Dịch ngoại tuyến</string>
+    <string name="ai_translation">Dịch bằng AI</string>
+    <string name="ai_provider">Nhà cung cấp AI</string>
+    <string name="ai_model">Mô hình AI</string>
+    <string name="translation_mode">Chế độ dịch</string>
+    <string name="full_screen_mode">Dịch toàn màn hình</string>
+    <string name="selection_mode">Dịch vùng chọn</string>
+    <string name="auto_mode">Dịch tự động (chỉ Google)</string>
+    <string name="start_translation">Bắt đầu dịch</string>
+    <string name="stop_translation">Dừng dịch</string>
+    
+    <!-- Settings -->
+    <string name="settings">Cài đặt</string>
+    <string name="api_keys">API Keys</string>
+    <string name="gemini_api_key">Gemini API Key</string>
+    <string name="openrouter_api_key">OpenRouter API Key</string>
+    <string name="google_translate_api_key">Google Translate API Key</string>
+    <string name="save_api_keys">Lưu API Keys</string>
+    <string name="overlay_settings">Cài đặt overlay</string>
+    <string name="overlay_opacity">Độ mờ overlay</string>
+    <string name="auto_translation_interval">Khoảng thời gian tự động (giây)</string>
+    
+    <!-- Permissions -->
+    <string name="permission_required">Cần quyền</string>
+    <string name="overlay_permission_message">Ứng dụng cần quyền hiển thị trên các ứng dụng khác để hoạt động.</string>
+    <string name="notification_permission_message">Cần quyền thông báo để chạy dịch vụ</string>
+    <string name="media_projection_permission_message">Cần quyền chụp màn hình để dịch</string>
+    <string name="grant_permission">Cấp quyền</string>
+    <string name="cancel">Hủy</string>
+    
+    <!-- Overlay Service -->
+    <string name="overlay_service_title">Dịch vụ dịch màn hình</string>
+    <string name="overlay_service_text">Đang chạy dịch vụ dịch màn hình</string>
+    
+    <!-- Languages -->
+    <string name="lang_auto">Tự động</string>
+    <string name="lang_vietnamese">Tiếng Việt</string>
+    <string name="lang_english">English</string>
+    <string name="lang_chinese">中文</string>
+    <string name="lang_japanese">日本語</string>
+    <string name="lang_korean">한국어</string>
+    <string name="lang_thai">ไทย</string>
+    <string name="lang_french">Français</string>
+    <string name="lang_german">Deutsch</string>
+    <string name="lang_spanish">Español</string>
+    
+    <!-- Errors -->
+    <string name="error_no_text_found">Không tìm thấy văn bản trong hình ảnh</string>
+    <string name="error_translation_failed">Dịch thất bại</string>
+    <string name="error_no_api_key">Không có API key</string>
+    <string name="error_rate_limit">Đã vượt quá giới hạn request</string>
+    <string name="error_network">Lỗi kết nối mạng</string>
+    
+    <!-- Success Messages -->
+    <string name="translation_success">Dịch thành công</string>
+    <string name="api_keys_saved">API keys đã được lưu</string>
+    <string name="settings_saved">Cài đặt đã được lưu</string>
+</resources>
